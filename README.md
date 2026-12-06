@@ -35,6 +35,9 @@ It includes programs, source codes, and simulation output screenshots for differ
 
 - Source code files
 - Proteus simulation results
+- Program output screenshots
+
+
 
 ## Purpose
 
