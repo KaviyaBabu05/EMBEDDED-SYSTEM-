@@ -12,10 +12,10 @@ It includes programs, source codes, and simulation output screenshots for differ
 
 ## Software and Development Tools
 
-| Purpose | Software / Tool |
-| Coding IDE | MPLAB X IDE v6.20 |
-| Compiler | MPLAB XC8 Compiler v3.10 |
-| Simulation | Proteus 8 Professional |
+ Software / Tool 
+1.Coding IDE-MPLAB X IDE v6.20 
+2. Compiler- MPLAB XC8 Compiler v3.10 
+3. Simulation-Proteus 8 Professional 
 
 ## Topics Covered – PIC16F877A
 
@@ -34,7 +34,6 @@ It includes programs, source codes, and simulation output screenshots for differ
 ## Repository Contents
 
 - Source code files
-- Program output screenshots
 - Proteus simulation results
 
 ## Purpose
